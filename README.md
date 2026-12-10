@@ -107,7 +107,7 @@ plt.show()
 # Final Weights & Bias
 final_weight = model.linear.weight.item()
 final_bias = model.linear.bias.item()
-print("\nName: Aravindan sd")
+print("\nName: AKASH M")
 print("Register No: 212223240003")
 print(f'\nFinal Weight: {final_weight:.8f}, Final Bias: {final_bias:.8f}')
 #  Best-Fit Line Calculation

@@ -124,8 +124,8 @@ plt.show()
 # Prediction for x = 120
 x_new = torch.tensor([[120.0]])  # New input as a tensor
 y_new_pred = model(x_new).item()  # Predict using trained model
-print("\nName: Aravindan sd")
-print("Register No: 212224243001")
+print("\nName: AKASH M")
+print("Register No: 212223240003")
 print(f"\nPrediction for x = 120: {y_new_pred:.8f}")
 ```
 
